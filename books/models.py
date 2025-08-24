@@ -10,7 +10,8 @@ class Genre(models.Model):
 class Book(models.Model):
     title = models.CharField(max_length=200)
     genre = models.ForeignKey(Genre, on_delete=models.CASCADE, related_name='books')
-    image = models.URLField(blank=True, null=True)
+    image = models.ImageField(upload_to='books/')
+    description = models.TextField(blank=True)
     created = models.DateTimeField(auto_now_add=True)
     updated = models.DateTimeField(auto_now=True)
 

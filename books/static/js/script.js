@@ -1,0 +1,1 @@
+alert("Salom, bu oddiy JS alert!");

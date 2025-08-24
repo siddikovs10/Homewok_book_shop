@@ -1,0 +1,40 @@
+/* Sidebar button default style */
+.sidebar-btn {
+       border: 1px solid #ddd;
+       color: #333;
+       background-color: #ffffff;
+       transition: all 0.3s ease;
+       text-align: left;
+}
+
+/* Sidebar button hover */
+.sidebar-btn:hover {
+background-color: #f0f0f0;
+box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+color: #000;
+}
+
+body { min-height: 100vh; display: flex; flex-direction: column; background-color: #f0f2f5; }
+
+.container-main { flex: 1; display: flex; margin-top: 20px; margin-bottom: 20px; }
+
+/* Layout sections */
+.sidebar, .content-area, .navbar-container, .footer-container {
+    transition: all 0.3s ease;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: #ffffff;
+}
+
+.sidebar { width: 220px; margin-right: 15px; }
+.content-area { flex: 1; }
+
+/* Hover effect for sections */
+.sidebar:hover, .content-area:hover, .navbar-container:hover, .footer-container:hover {
+     box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+     background-color: #f8f9fa;
+}
+
+/* Card hover effect */
+.card { transition: all 0.3s ease; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
